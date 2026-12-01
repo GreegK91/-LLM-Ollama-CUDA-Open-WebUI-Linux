@@ -71,7 +71,7 @@ sudo pacman -S docker docker-compose
 sudo systemctl enable --now docker
 
 # Добавление текущего пользователя в группу docker
-sudo usermod -aG docker \$USER
+sudo usermod -aG docker $USER
 newgrp docker
 ```
 
